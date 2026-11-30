@@ -39,7 +39,7 @@ As drivers record their journeys, the routes they take reveal streets missing fr
 * "About page: the idea behind the map, Syria Organic Maps links, the privacy policy and this version history.
 * The recording light also pulses while it is green and a recording is running.
 
-### 2026.11.29
+### 2026.11.28-7
 * Before anything is sent to our server, the app shows what it collects and asks for your consent, at every sign-in.
 * Delete your account and all its data at any time in Settings → Account.
 * North button on the map. Its needle always points north, and one tap turns the map back to north up.
