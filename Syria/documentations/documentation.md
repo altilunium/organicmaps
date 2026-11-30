@@ -1,5 +1,7 @@
 # sy.openstreetmap.organicmaps
 
+https://organicmaps.openstreetmap.sy/
+
 ## About Syria Organic Maps
 
 This application is a derivative of the open-source Organic Maps app, tailored for Syria and utilizing local OpenStreetMap data for the country. It is developed and maintained by the OpenStreetMap Syria community.
