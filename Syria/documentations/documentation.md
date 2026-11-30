@@ -44,3 +44,7 @@ As drivers record their journeys, the routes they take reveal streets missing fr
 * Delete your account and all its data at any time in Settings → Account.
 * North button on the map. Its needle always points north, and one tap turns the map back to north up.
 * The app is now called خرائط سوريا  (kharayith suuriyaa / Maps of Syria) in Arabic.
+
+### 2026.11.29
+* Leave the app while driving and the map stays on screen in a small window, with the next turn, the time left and a green light while recording, and buttons to mute the voice or stop navigation.
+* Landscape navigation: the help button and the recording light now stand next to the zoom buttons instead of under them
