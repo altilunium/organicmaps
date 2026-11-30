@@ -10,6 +10,22 @@ Maps and navigation for Syria that work offline—free and open-source. Every jo
 
 As drivers record their journeys, the routes they take reveal streets missing from the map of Syria. The OpenStreetMap Syria community then adds these to OpenStreetMap, making them accessible to everyone. Our logo brings together the two projects upon which the application is built: OpenStreetMap Syria and Organic Maps.
 
+----
+
+Syria Organic Maps is an offline mapping and navigation application for Syria. It is available in Arabic, completely free, and contains no advertisements. Developed by the OpenStreetMap Syria community—based on the open-source "Organic Maps" application—it utilizes local OpenStreetMap data for Syria. Many users search for it under names like "Syria Maps" or "Offline Syria Map."
+
+* Offline Functionality : The complete map of Syria is downloaded upon the first launch. Afterward, search, navigation, and voice-guided directions work entirely offline, helping you save both mobile data and battery life.
+* Arabic Navigation : Get routes for driving, walking, or cycling, complete with step-by-step voice guidance in Arabic.
+* Fast Search : Easily search for cities, neighborhoods, streets, and businesses in Damascus, Aleppo, Homs, Hama, Latakia, Tartus, Deir ez-Zor, and all other governorates.
+* Record Your Trips : Track your journeys with the tap of a button. Routes are saved locally on your phone and uploaded once an internet connection becomes available. Your recordings help the OpenStreetMap Syria community add missing roads to the map. You can register with or without your phone number.
+* Live Location : Share your real-time location while driving—only when you choose to enable it—with automatic deactivation once you stop moving.
+* Share Places : Send a link to any location; the link will open the app directly at that spot. If the recipient does not have the app, they can still view the location on the map.
+* Updated Maps :  The map of Syria receives monthly updates, independent of any app updates.
+* Privacy First :  No ads, no tracking. No data is sent to our servers without your explicit consent, and you can delete your account and all associated data via the settings at any time. <b>From Organic Maps:</b> Bookmarks and tracks (KML, GPX, and GeoJSON), contour lines and hiking trails, night mode, and map editing via OpenStreetMap.
+
+Free, open-source maps of Syria. Map data © OpenStreetMap contributors. This application is not officially affiliated with the Organic Maps project.
+
+
 
 ## Version
 ### 2026.11.19-9
